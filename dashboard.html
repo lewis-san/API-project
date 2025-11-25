@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to LewRealtors</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f4f5f7;
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1560185127-6a8c1a22d27f') center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        .hero-content h1 {
+            font-size: 56px;
+            margin: 0;
+            font-weight: 700;
+        }
+        .hero-content p {
+            font-size: 22px;
+            margin-top: 15px;
+            font-weight: 400;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 30px;
+            background: #0099cc;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #007399;
+        }
+        .features {
+            display: flex;
+            justify-content: space-around;
+            padding: 60px 10%;
+            flex-wrap: wrap;
+            background: white;
+        }
+        .feature-box {
+            width: 280px;
+            margin: 20px;
+            text-align: center;
+        }
+        .feature-box h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .feature-box p {
+            color: #555;
+            font-size: 15px;
+        }
+        footer {
+            background: #2a2a2a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <div class="hero-content">
+        <h1>Welcome to LewRealtors</h1>
+        <p>© Let us help you find your dream home - LewRealtors 2025</p>
+        <a href="index.html" class="btn">Get Started</a>
+    </div>
+</div>
+
+<div class="features">
+    <div class="feature-box">
+        <h3>Browse Properties</h3>
+        <p>Explore a wide variety of apartments, houses, and land for sale or rent.</p>
+    </div>
+    <div class="feature-box">
+        <h3>Connect with Agents</h3>
+        <p>Reach verified agents quickly and schedule viewings hassle-free.</p>
+    </div>
+    <div class="feature-box">
+        <h3>User-Friendly Dashboard</h3>
+        <p>Manage your property searches and view favorites easily in one place.</p>
+    </div>
+</div>
+
+<footer>
+    © Let us help you find your dream home - LewRealtors 2025
+</footer>
+
+</body>
+</html>
