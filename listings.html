@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Listings</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: #f4f5f7;
+        }
+        .navbar {
+            background: #ffffff;
+            padding: 18px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e4e4e4;
+        }
+        .navbar a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #444;
+            font-weight: 500;
+        }
+        .navbar a:hover {
+            color: #0099cc;
+        }
+        .container {
+            width: 85%;
+            margin: 30px auto;
+        }
+        h1 {
+            text-align: center;
+            font-size: 30px;
+            font-weight: 600;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .info {
+            padding: 15px;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #0099cc;
+            border: none;
+            border-radius: 6px;
+            color: #fff;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background: #007399;
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <h2>RealEstatePro</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="listings.html">Listings</a>
+        <a href="agents.html">Agents</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</div>
+
+<div class="container">
+    <h1>All Available Properties</h1>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be" alt="">
+            <div class="info">
+                <h3>3 Bedroom Apartment</h3>
+                <p>Nairobi • Ksh 4,500,000</p>
+                <button>View Details</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae">
+            <div class="info">
+                <h3>Modern Single Room</h3>
+                <p>Westlands • Ksh 18,000 / month</p>
+                <button>View Details</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+            <div class="info">
+                <h3>Luxury Mansion</h3>
+                <p>Runda • Ksh 25,000,000</p>
+                <button>View Details</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
